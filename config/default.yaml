@@ -1,0 +1,16 @@
+# @package _global_
+
+defaults:
+  - algorithm: qlearning
+  - environment: grid_nav
+  - training: default
+
+# Global settings
+seed: 42
+log_level: INFO
+
+# Paths
+data_dir: data/
+models_dir: models/
+checkpoints_dir: checkpoints/
+assets_dir: assets/

@@ -1,0 +1,6 @@
+# @package training
+
+episodes: 1000
+log_interval: 100
+save_interval: 500
+eval_episodes: 100

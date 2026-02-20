@@ -1,0 +1,6 @@
+# @package environment
+
+type: discrete
+grid_size: [10, 10]
+max_steps: 200
+render_mode: null
